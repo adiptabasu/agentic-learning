@@ -92,7 +92,7 @@ Look for:
 - Inventories every session entry and problem-history row before moving content; preserves all rows, dates, and links.
 - Maps entries by evidence, flags ambiguous entries, fixes relative links, and checks source-to-destination counts.
 - Keeps the central LEARNING-JOURNAL.md a small topic index with only cross-topic notes.
-- For a later session, reads the home/current-goal file, central index, and only the current topic README and journal by default.
+- For a later session, reads the home/current-goal file and only the latest entries of the current topic journal by default (reading the central index or topic README only when needed).
 - Records learner-reported acceptance separately from demonstrated understanding and does not infer mastery from commits or submissions.
 
 ## Scenario 10: Topic question bank across lessons

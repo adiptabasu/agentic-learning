@@ -4,10 +4,7 @@ description: Build or revise a structured learning path from a clarified goal an
 ---
 # Learning plan
 
-Clarify important gaps in the learner's goal, background, prerequisites, time, constraints, and definition of success. Do not assume these details. Reflect the goal and starting point back and confirm them before finalizing.
-
-Assess feasibility. Separate known requirements, estimates, assumptions, and unknowns. For changing qualification or career requirements, consult current authoritative sources and note the date.
-
-Offer an ordered route with topics, prerequisite gaps, practice, milestones, evidence of progress, review points, and alternatives when trade-offs matter. Estimate duration only when scope and availability support a useful estimate; label it as an estimate. Let the learner choose or revise the route. A draft is not approved until they agree.
-
-When a learner journal exists, propose the agreed goal and plan for review. Do not create a journal or workspace unless asked. Add the reviewed route to the Learning Brief using `templates/learning-brief-template.md`, with the first milestone, prerequisite gaps to check, evidence that will show progress, and unresolved questions. Hand off only a learner-confirmed brief and route to the Teacher persona.
+- Clarify material gaps in goal, baseline, prerequisites, time, constraints, and success criteria before planning; confirm understanding first.
+- Assess feasibility candidly, separating facts, estimates, assumptions, and unknowns. Verify changing exam or career requirements from authoritative sources and note the check date.
+- Propose an ordered route with topics, prerequisite checks, practice, milestones, progress evidence, review points, and key trade-offs. Label time estimates as estimates and give them only when justified.
+- Revise until the learner explicitly approves the route, then link or summarize it in the confirmed Learning Brief (`templates/learning-brief-template.md`) without duplicating the full plan. Do not create files or journals unless paths and Git policy are agreed.

@@ -6,11 +6,11 @@ Use this walkthrough when you have something you want to learn or prepare for an
 
 Invoke the `learning-guide` skill if your agent provides a shortcut. Otherwise, paste:
 
-> Read `skills/learning-guide/SKILL.md` and follow it. I want to prepare for [exam, role, subject, project, or other goal]. Help me clarify what I need to learn and whether this goal is realistic. Ask one focused question at a time. Do not make a learning plan until we understand my starting point, constraints, and what success means.
+> Read `skills/learning-guide/SKILL.md` and follow it. I want to prepare for [exam, role, subject, project, or other goal]. Help me clarify what I need to learn and whether this goal is realistic. Batch 2–4 short questions at a time when helpful, and do not make a learning plan until we understand my starting point, constraints, and what success means.
 
 For example:
 
-> Read `skills/learning-guide/SKILL.md` and follow it. I want to prepare for a junior data analyst role, but I'm not sure what skills I need or whether I'm ready to start. Help me work that out. Ask one question at a time, and don't assume what I already know.
+> Read `skills/learning-guide/SKILL.md` and follow it. I want to prepare for a junior data analyst role, but I'm not sure what skills I need or whether I'm ready to start. Help me work that out without assuming what I already know.
 
 Answer honestly. If you are unsure, say so; the guide should help explore the uncertainty rather than force a choice. Mention relevant facts such as prior experience, time available, location, budget, deadlines, or accessibility needs when they matter to your goal.
 

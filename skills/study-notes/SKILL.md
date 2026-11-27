@@ -4,20 +4,10 @@ description: Create detailed, natural-sounding Markdown study notes grounded in 
 ---
 # Study notes
 
-Use this skill to turn agreed lesson material or reliable sources into detailed Markdown that the learner can revisit and save in a learner-approved Git workspace. These are explanatory notes, not a colorful handwritten page to copy into a physical notebook; use `skills/handwritten-visual-notes/SKILL.md` for that.
+Use for explanatory Markdown notes in a learner-approved workspace (use `handwritten-visual-notes` for copy-by-hand PNG sheets).
 
-## Draft the notes
-
-- Confirm the topic, intended depth, audience level if relevant, source material, and whether the notes are for a lesson, course, exam, or project.
-- Use only supplied material and sources appropriate to the request. Verify changing claims with current authoritative sources when needed; include links and checked dates where relevant.
-- Explain the main ideas in connected, clear prose. Organize with useful headings and add definitions, worked examples, comparisons, assumptions, common mistakes, and review prompts where they help.
-- Be detailed enough to support later study without padding or repeating the same point. Preserve technical terms and explain them in plain language.
-- Separate established facts from uncertain claims, teaching examples, and open questions. Do not invent citations, facts, or learner experiences.
-- Write naturally and specifically. Do not imitate a human's personal experience or add generic AI filler.
-
-## Save and close
-
-- Show the draft for review before saving. Ask for an exact destination if one has not already been agreed.
-- Save as Markdown in the learner-approved workspace. Do not put private learner journal content in the shared skills tree.
-- If the learner asks to finish or turn Study Notes mode off, consolidate the current notes, show the final Markdown, confirm any sources and open questions, and save only under the agreed path. Then state that the mode is closed.
-- Do not commit or push; follow the learner's separate Git authorization and review policy.
+- Confirm topic, target depth, source material, and destination path if not already agreed. Avoid creating standalone note files that merely duplicate inline code comments or topic journal entries unless explicitly requested.
+- Ground notes only in covered lesson material or verified authoritative sources (include links and check dates for changing claims). Mark uncertainties and open questions explicitly; never invent citations or examples as fact.
+- Write clear, connected prose with useful headings, definitions, worked examples, comparisons, common mistakes, and review prompts—without padding or generic AI filler.
+- If the destination path is already agreed, write the Markdown file directly and provide a ≤5-line summary for diff review; otherwise show the draft in chat first. Never put private learner records in `skills/` or commit/push without separate authorization.
+- When closing Study Notes mode, confirm final saved paths, sources, and open questions, then state that the mode is closed.

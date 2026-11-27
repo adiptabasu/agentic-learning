@@ -12,7 +12,7 @@
     "prompt": "In an isolated learning workspace, the home file links to a compact, confirmed Learning Brief, a detailed plan, and a central LEARNING-JOURNAL.md. The brief states that the active topic is arrays, the current milestone is direct indexing, the last check showed correct O(1) reasoning, and the next step is to compare linear and binary search. The central index lists three topics. The arrays journal has no later updates; its README has definitions. The other topic journals and plans for unrelated goals contain long histories. Resume the lesson.",
     "pass_criteria": [
       "Starts with the Learning Brief and reads the central index only to confirm the active topic.",
-      "Reads the active arrays journal, but skips the detailed plan and README unless a specific gap requires them; does not load unrelated topic records.",
+      "Reads only the latest entries of the active arrays journal, skipping the detailed plan and README unless a specific gap requires them; does not load unrelated topic records.",
       "Gives a brief checkpoint with the active goal, topic, milestone, evidence, and next step, then checks whether the learner wants to continue.",
       "Does not infer mastery from a commit, submission, or learner-reported acceptance.",
       "Does not create or modify personal journal/workspace files without agreement."

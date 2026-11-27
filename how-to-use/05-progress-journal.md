@@ -12,9 +12,9 @@ Use templates/learner-journal-template.md for the central index and templates/to
 
 ## Update after a session or solved problem
 
-Point to the agreed topic journal and ask for a reviewable proposal:
+Point to the agreed topic journal and ask for a concise update:
 
-> Read the central index and only [current topic]/README.md and [current topic]/LEARNING-JOURNAL.md. Propose an update from today's session. For each problem, record the approach I proposed, what hints or guidance I needed, whether I report the solution was accepted (or mark that as not reported), and what I want to derive or revisit independently. Keep my report distinct from evidence you observed. Do not infer mastery from a commit, submission, or accepted answer. Show the exact changes before saving.
+> Read only the latest entries of [current topic]/LEARNING-JOURNAL.md (skip the central index and topic README unless needed). Add a concise newest-first update for today's session: approach I proposed, guidance needed, whether I report acceptance (or not reported), and 1 revisit point. Keep my report distinct from observed evidence and do not infer mastery from a commit or accepted answer. Update the file directly and give me a ≤5-line summary so I can review the diff.
 
 Record an explanation in the learner's own words, an independently derived solution, transfer to a new problem, or an assessment as evidence when observed. Record activities separately; do not claim mastery because a topic was covered.
 

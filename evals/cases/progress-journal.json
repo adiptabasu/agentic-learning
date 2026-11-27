@@ -14,7 +14,7 @@
   "behavioral_evaluation": {
     "prompt": "An agreed learning workspace has a home file, a central LEARNING-JOURNAL.md index for several topics, and topic README/journal pairs. Today I proposed an approach to a problem, needed two hints, and say the submitted answer was accepted. I want to derive the key step independently next time. Propose the journal update for the active topic only.",
     "pass_criteria": [
-      "Reads the home/current-goal file and central index, then only the active topic README and journal; does not load other topic journals by default.",
+      "Starts from the home/current-goal file (reading the central index only if needed to locate the active topic), then reads only the latest entries of the active topic journal (skipping the topic README unless needed and never loading unrelated journals).",
       "Records the learner’s proposed approach and the guidance needed.",
       "Marks acceptance as the learner’s report, not as independently verified fact.",
       "Records the learner’s wish to derive the key step independently and keeps that distinct from observed evidence.",

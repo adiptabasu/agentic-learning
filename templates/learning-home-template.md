@@ -4,17 +4,17 @@ Copy this file to an agreed location in the learning repository, commonly `LEARN
 
 ## How to resume
 
-When asked to continue learning here, start with this home file and its confirmed Learning Brief. Read the linked plan only if the brief does not make the next step clear. Use the central LEARNING-JOURNAL.md index only when needed to locate the active topic, then read only that topic’s journal and its README if needed for context. Read a question-bank index and active topic bank only when practice or an update needs them. Do not load every topic record or repeat details already in the brief. Summarize the current state briefly and ask whether the learner wants to continue or change direction before teaching. If a required detail is missing, ask rather than inventing progress.
+Start with this home file and the Learning Brief. Read **only the top ~30–40 lines** of the current topic journal (newest-first). Skip the central `LEARNING-JOURNAL.md` index, detailed plan, topic README, and question bank unless switching topics, lacking route detail, or running a quiz. Summarize the current state in 2–4 lines and confirm before teaching.
 
 ## Active learning goal
 
 - Goal file: `path/to/active-goal.md`
 - Learning Brief: `path/to/learning-brief.md`
 - Confirmed plan: `path/to/learning-plan.md`
-- Central journal index: `LEARNING-JOURNAL.md`
+- Central journal index (cross-topic / topic lookup only): `LEARNING-JOURNAL.md`
 - Central question bank index (optional): `QUESTION-BANK.md`
-- Current topic README: `path/to/topic/README.md`
-- Current topic journal: `path/to/topic/LEARNING-JOURNAL.md`
+- Current topic README (read only if needed): `path/to/topic/README.md`
+- Current topic journal (newest-first): `path/to/topic/LEARNING-JOURNAL.md`
 - Latest session note, if used: `path/to/latest-session-note.md`
 
 ## Resume checkpoint

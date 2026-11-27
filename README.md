@@ -37,16 +37,16 @@ The Learning Counselor should be candid and respectful. It should not promise su
 
 ## Repository structure
 
-- AGENTS.md — shared project guidance for agents that read this convention.
+- AGENTS.md — shared project guidance and universal guardrails for agents.
 - HANDWRITTEN-VISUAL-NOTES-PALETTE.md — optional reusable color preferences for handwritten visual sheets.
-- personas/ — portable Learning Counselor and Teacher behavior definitions.
-- skills/ — canonical, tool-independent skill sources.
-- templates/ — blank formats for the Counselor-to-Teacher Learning Brief, detailed Markdown notes, optional topic question banks, journal indexes, topic journals, session notes, and a repo-local learning continuity index.
+- personas/ — portable human-facing reference descriptions of the Learning Counselor and Teacher roles (key behavioral rules are inlined in `skills/` so agents need only one file read).
+- skills/ — self-contained, canonical, tool-independent skill sources.
+- templates/ — blank formats for the Learning Brief, Markdown notes, question banks, journal indexes, reverse-chronological topic journals, session notes, and a learning continuity index.
 - evals/ — manual workflow scenarios and skill-specific evaluation cases.
-- scripts/sync_skills.py — copies canonical skill files into a selected host's native skill folder.
+- scripts/sync_skills.py — copies selected or all canonical skill files into a host's native skill folder (including an external `--target` learning repo).
 - No host-specific skills folder is included until a learner selects and initializes a host.
 
-Personas describe the ongoing teaching and guidance approach. Skills define invocable workflows. Persona files are portable references; each host may use a different format or may not expose personas as commands.
+Personas describe the teaching and guidance philosophy for humans. Skills are self-contained invocable workflows so agents do not have to read multiple instruction files per session.
 
 ## Canonical skills and host discovery
 
@@ -64,8 +64,9 @@ The sync script never deletes files. Without --write, it reports missing and dif
 
     python3 scripts/sync_skills.py --host codex --write
     python3 scripts/sync_skills.py --host all --write
+    python3 scripts/sync_skills.py --host codex --target ../my-learning-repo --skills teacher progress-journal --write
 
-The host choices are abacus, codex, claude, or all. The script is an optional way to populate native folders after the host has been selected and the change is agreed. It does not initialize Git.
+The host choices are abacus, codex, claude, or all. Use `--target` to sync into another learning repository and `--skills` to copy only the workflows you use. The script is an optional way to populate native folders after the host has been selected and the change is agreed. It does not initialize Git.
 
 ## Personas
 
@@ -105,7 +106,7 @@ Use templates/learning-brief-template.md for the counselor-to-Teacher handoff, t
 
 ## Keep session context small
 
-During normal learning, load the active skill and only the records needed for the next step. Start from the Learning Brief; follow its plan link only when route details are missing. Read the active topic journal, README, and question bank only when they add relevant context. Keep briefs near 200 words, omit empty fields, and link to detailed plans instead of repeating them. Do not load the full README, evaluation cases, templates, all skills, or unrelated topic records into an ordinary lesson.
+During normal learning, load only the active skill and the minimum records needed for the next step. Start from the agreed learning home or Learning Brief (which should point directly to the active topic journal and next step); skip the central journal index, full plan, topic README, and question bank unless needed. Keep topic journals newest-first so agents only read the top ~30–40 lines, keep briefs near 200 words, and write updates directly for diff review when paths are already agreed instead of printing full drafts in chat. Do not load the full README, evaluation cases, templates, `personas/`, all skills, or unrelated topic records into an ordinary lesson.
 
 ## Existing learning repositories
 

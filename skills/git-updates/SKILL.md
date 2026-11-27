@@ -4,10 +4,8 @@ description: Prepare and publish agreed learning-system or journal changes using
 ---
 # Git updates
 
-Follow the learner's agreed Git policy. Preparing or staging files does not itself authorize committing or pushing. Authorization to commit does not imply authorization to push, and authorization to push does not imply authorization to commit.
-
-Confirm repository, branch, intended files, and whether the request covers review, staging, commit, push, or only some of those. Inspect status and diffs. Flag private learner data, secrets, generated files, and unexpected changes.
-
-Before each commit or push, summarize exactly what will be included and the destination. Exclude journal or private data unless the learner explicitly wants it tracked and the destination is confirmed. Ask for specific approval unless the instruction explicitly authorizes that action and scope. Every commit message must have a specific subject and a detailed body explaining why the change was made, what changed, and which checks were actually run (or that none were run). Never claim unsupported verification. Use the learner's agreed style for the subject. Do not invent remotes or change Git configuration without authorization.
-
-After action, report the commit, push destination, and result. Do not silently retry a broader operation. Never delete history, force-push, or rewrite commits unless the learner explicitly requests that exact action.
+- Authorization is scoped per action: staging, committing, and pushing each require explicit authorization unless the learner's request explicitly covers them.
+- Inspect `git status`, branch, upstream, and staged/working diff; flag private learner data, secrets, generated files, or unrelated changes.
+- Before committing or pushing, state the exact files and destination unless already authorized in the current request. Exclude private/journal data unless explicitly tracked.
+- Follow the learner's commit convention (`writing` skill) with a specific subject and detailed body (why, what changed, and checks actually run). When the user wants to run Git themselves to save tokens, output ready-to-run `git add`, `git commit -m "<subject>" -m "<body>"`, and `git push <remote> <branch>` commands. Never rewrite history, force-push, invent remotes, or broaden a failed operation silently.
+- After acting, report the resulting commit hash, destination, and working-tree status.
